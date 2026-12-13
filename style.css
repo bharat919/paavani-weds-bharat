@@ -1,0 +1,855 @@
+:root{
+    --maroon:#6d3047;
+    --gold:#c8a15b;
+    --cream:#faf8f5;
+    --white:#ffffff;
+    --shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf8f5;
+    color:var(--maroon);
+    overflow-x:hidden;
+}
+
+/* ==========================
+   BACKGROUND
+========================== */
+
+.mandala-overlay{
+    position:fixed;
+    inset:0;
+    background:url("assets/images/mandala.png");
+    background-size:900px;
+    opacity:.018;
+    pointer-events:none;
+    z-index:0;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.top-bar{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    height:72px;
+
+    background:rgba(255,255,255,.94);
+
+    backdrop-filter:blur(12px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 28px;
+
+    border-bottom:1px solid rgba(0,0,0,.05);
+
+    z-index:1000;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:600;
+}
+
+.controls{
+    display:flex;
+    gap:12px;
+}
+
+.controls button{
+    border:none;
+    border-radius:40px;
+    background:var(--maroon);
+    color:white;
+    cursor:pointer;
+    padding:12px 20px;
+    transition:.3s;
+}
+
+.controls button:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    padding-top:90px;
+}
+
+
+
+/* ==========================
+   HERO CARD
+========================== */
+
+/* ==========================================
+   CARD CORNER FLOWERS
+========================================== */
+.hero-center{
+
+    position:relative;
+
+    overflow:hidden;
+
+    width:700px;
+
+    max-width:90%;
+
+    min-height:750px;
+
+    margin:auto;
+
+    padding:70px;
+
+    border-radius:32px;
+
+    background:
+    rgba(255,255,255,.88);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.08);
+
+    text-align:center;
+
+    z-index:10;
+
+}
+
+
+
+/* ==========================
+   GANESHA
+========================== */
+
+.ganesha{
+    width:120px;
+    margin-bottom:18px;
+}
+
+.ganesha-text{
+
+    color:var(--gold);
+
+    letter-spacing:4px;
+
+    font-size:13px;
+
+    margin-bottom:28px;
+}
+
+/* ==========================
+   PB LOGO
+========================== */
+
+.pb-logo-img{
+
+    width:120px;
+
+    height:auto;
+
+    display:block;
+
+    margin:0 auto 30px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+/* ==========================
+   HERO TITLE
+========================== */
+
+.invitation-title{
+
+    font-size:24px;
+
+    color:#a17c43;
+
+    margin-bottom:30px;
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond', serif;
+
+    font-size:72px;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    color:#6d3047;
+
+    text-align:center;
+
+    margin:25px 0;
+}
+
+.hero h1 span{
+
+    display:block;
+
+    color:var(--gold);
+
+    font-size:26px;
+
+    margin:10px 0;
+}
+
+.date{
+
+    font-size:18px;
+
+    font-weight:500;
+
+    margin-top:8px;
+}
+
+.location{
+
+    font-size:16px;
+
+    color:#8f7143;
+
+    margin-top:6px;
+}
+
+/* ==========================
+   DIVIDER
+========================== */
+
+.hero-divider{
+
+    width:100px;
+
+    height:2px;
+
+    background:var(--gold);
+
+    margin:25px auto;
+}
+
+.hero-message{
+
+    width:380px;
+
+    max-width:90%;
+
+    margin:0 auto;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    color:#8f7143;
+
+}
+
+/* ==========================
+   COUNTDOWN
+========================== */
+
+.countdown{
+
+    padding:90px 20px;
+
+    text-align:center;
+}
+
+.countdown h2{
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:40px;
+}
+
+.timer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.timer div{
+
+    background:white;
+
+    width:120px;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:var(--shadow);
+}
+
+.timer span{
+
+    display:block;
+
+    font-size:34px;
+
+    font-weight:bold;
+}
+
+/* ==========================
+   COUPLE SECTION
+========================== */
+
+.couple{
+
+    text-align:center;
+
+    padding:90px 20px;
+}
+
+.couple h2{
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:40px;
+}
+
+/* =====================================
+   INFINITY COUPLE
+===================================== */
+
+.infinity-couple{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:0;
+
+    flex-wrap:wrap;
+
+    margin-top:50px;
+
+}
+
+.infinity-photo{
+
+    width:300px;
+
+    text-align:center;
+
+    position:relative;
+
+}
+
+.infinity-photo img{
+
+    width:100%;
+
+    height:380px;
+
+    object-fit:cover;
+
+    border:5px solid #c8a15b;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+}
+
+/* Left Loop */
+
+.left-photo img{
+
+    border-radius:
+    180px 40px 40px 180px;
+
+}
+
+/* Right Loop */
+
+.right-photo img{
+
+    border-radius:
+    40px 180px 180px 40px;
+
+}
+
+.infinity-photo h3{
+
+    margin-top:15px;
+
+    font-size:28px;
+
+    color:#6d3047;
+
+    font-family:
+    'Cormorant Garamond',serif;
+
+}
+
+.infinity-love{
+
+    width:120px;
+
+    text-align:center;
+
+    color:#c8a15b;
+
+    font-size:48px;
+
+    font-weight:bold;
+
+}
+
+.infinity-love p{
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    margin-top:10px;
+
+}
+
+/* ==========================
+   INVITATION SECTIONS
+========================== */
+
+.telugu{
+
+    background:#fff5ea;
+
+    padding:90px 20px;
+
+    text-align:center;
+}
+
+.telugu h2{
+
+    margin-bottom:25px;
+
+    font-family:'Cinzel',serif;
+}
+
+.telugu p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:19px;
+}
+
+/* ==========================
+   PREMIUM EVENTS
+========================== */
+
+.events{
+
+    max-width:1000px;
+
+    margin:0 auto;
+
+    padding:80px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.event-card-premium{
+
+    background:
+    rgba(255,255,255,.85);
+
+    border:1px solid #dac4a3;
+
+    border-radius:16px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.04);
+
+    transition:.3s;
+}
+
+.event-card-premium:hover{
+
+    transform:
+    translateY(-5px);
+}
+
+.event-icon{
+
+    font-size:48px;
+
+    color:#c8a15b;
+
+    margin-bottom:18px;
+}
+
+.event-label{
+
+    font-size:14px;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+    color:#b28b50;
+
+    margin-bottom:20px;
+}
+
+.event-card-premium h2{
+
+    font-family:'Cinzel',serif;
+
+    font-size:38px;
+
+    font-weight:400;
+
+    color:#6d3047;
+
+    margin-bottom:15p.x;
+}
+
+.event-card-premium h3{
+
+    font-size:28px;
+
+    font-weight:400;
+
+    color:#6d3047;
+
+    margin-bottom:15px;
+}
+
+.event-card-premium p{
+
+    font-size:20px;
+
+    color:#734d5f;
+
+    line-height:1.8;
+}
+
+/* ==========================
+   DIRECTIONS BUTTON
+========================== */
+
+.direction-btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:14px 34px;
+
+    background:#6d3047;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:.3s;
+}
+
+.direction-btn:hover{
+
+    background:#553040;
+}
+
+/* ==========================
+   MUSIC
+========================== */
+
+.music-section{
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+audio{
+
+    width:320px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:var(--maroon);
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px 20px;
+}
+
+/* ==========================
+   FLOATING PETALS
+========================== */
+
+.petal{
+
+    position:fixed;
+
+    width:20px;
+    height:20px;
+
+    background-image:
+    url("assets/images/petal.png");
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    pointer-events:none;
+
+    animation:fall linear infinite;
+
+    z-index:1;
+}
+
+@keyframes fall{
+
+    0%{
+        transform:
+        translateY(-100px)
+        rotate(0deg);
+    }
+
+    100%{
+        transform:
+        translateY(120vh)
+        rotate(360deg);
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:900px){
+
+    .flower-left,
+    .flower-right{
+        display:none;
+    }
+
+    .hero-center{
+
+        width:95%;
+
+        min-height:auto;
+
+        padding:35px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .pb-logo{
+        width:80px;
+        height:80px;
+        font-size:28px;
+    }
+
+    .ganesha{
+        width:90px;
+    }
+
+    .top-bar{
+
+        flex-direction:column;
+
+        height:auto;
+
+        padding:15px;
+
+        gap:10px;
+    }
+
+    .controls{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .card img{
+
+        width:220px;
+
+        height:280px;
+    }
+
+    .event-card-premium{
+
+        padding:30px;
+    }
+
+    .event-card-premium h2{
+
+        font-size:28px;
+    }
+
+    .event-card-premium h3{
+
+        font-size:22px;
+    }
+
+    .event-card-premium p{
+
+        font-size:16px;
+    }
+}
+
+/* Corner Flowers */
+
+.corner-flower{
+    position:absolute;
+    width:50px;
+    opacity:.6;
+    z-index:2;
+}
+
+.corner-flower img{
+    width:100%;
+    display:block;
+}
+
+.top-left{
+    top:15px;
+    left:15px;
+}
+
+.top-right{
+    top:15px;
+    right:15px;
+    transform:scaleX(-1);
+}
+
+.bottom-left{
+    bottom:15px;
+    left:15px;
+    transform:scaleY(-1);
+}
+
+.bottom-right{
+    bottom:15px;
+    right:15px;
+    transform:scaleX(-1) scaleY(-1);
+}
+
+/* ==========================================
+   ROSE PETALS + AKSHINTALU EFFECT
+========================================== */
+
+.fall-item{
+
+    position:fixed;
+
+    top:-50px;
+
+    pointer-events:none;
+
+    z-index:9999;
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    animation:fall linear infinite;
+
+}
+
+.red-rose{
+
+    background-image:
+    url("assets/images/red-rose-petal.png");
+
+}
+
+.pink-rose{
+
+    background-image:
+    url("assets/images/pink-rose-petal.png");
+
+}
+
+.rice{
+
+    background-image:
+    url("assets/images/akshintalu.png");
+
+}
+
+@keyframes fall {
+
+    0%{
+        transform:
+        translateY(-100px)
+        translateX(0px)
+        rotate(0deg);
+    }
+
+    100%{
+        transform:
+        translateY(120vh)
+        translateX(80px)
+        rotate(360deg);
+    }
+
+}
